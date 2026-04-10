@@ -1,0 +1,30 @@
+@import "./colori";
+
+nav {
+    a {
+        width: 10%;
+        img{width: 100%;}
+    }
+}
+
+button.bg-transparent.text-light-grey {
+    border: 1px solid $text-light-grey;
+}
+
+.nav-link {
+    &.small-forzato {
+    font-size: 0.75rem;
+    width: 100%;   
+    }
+}
+
+.icone {
+    width: 30px;
+    height: 20px;
+    padding: 0.25rem;
+}
+
+.smaller {
+    font-size: 0.6rem;
+}
+

@@ -1,3 +1,29 @@
+.text-light-grey {
+  color: lightgray;
+}
+
+nav a {
+  width: 10%;
+}
+nav a img {
+  width: 100%;
+}
+
+.nav-link.small-forzato {
+  font-size: 0.75rem;
+  width: 100%;
+}
+
+.icone {
+  width: 30px;
+  height: 20px;
+  padding: 0.25rem;
+}
+
+.smaller {
+  font-size: 0.6rem;
+}
+
 nav a {
   width: 10%;
 }
