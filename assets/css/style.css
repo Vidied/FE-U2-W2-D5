@@ -18,6 +18,21 @@
   font-size: 0.6rem;
 }
 
+.smaller2 {
+  font-size: 0.8rem;
+}
+
+.btn-trasp {
+  background-color: transparent;
+  border: 1px solid grey;
+  color: grey;
+  letter-spacing: 2px;
+}
+.btn-trasp:hover {
+  color: white;
+  border-color: white;
+}
+
 nav a {
   display: inline-block;
   width: 10%;
@@ -43,4 +58,9 @@ textarea {
   color: white;
   overflow: hidden;
   resize: none;
+}
+
+.form-check-input:checked {
+  background-color: transparent;
+  border-color: grey;
 }/*# sourceMappingURL=style.css.map */

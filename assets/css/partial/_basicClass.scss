@@ -4,6 +4,21 @@
     font-size: 0.6rem;
 }
 
+.smaller2 {
+    font-size: 0.8rem;
+}
+
+.btn-trasp {
+    background-color: transparent;
+    border: 1px solid grey;
+    color:  grey;
+    letter-spacing: 2px;
+    &:hover {
+        color: white;
+        border-color: white;
+    }
+}
+
 // PAGINA HOME
 
 nav {
@@ -37,4 +52,9 @@ textarea {
     color:  white;
     overflow: hidden;
     resize: none;
+}
+
+.form-check-input:checked {
+    background-color: transparent;
+    border-color: grey;
 }
