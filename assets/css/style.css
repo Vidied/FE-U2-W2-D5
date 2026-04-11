@@ -27,6 +27,7 @@
   border: 1px solid grey;
   color: grey;
   letter-spacing: 2px;
+  font-weight: 500;
 }
 .btn-trasp:hover {
   color: white;
@@ -60,7 +61,23 @@ textarea {
   resize: none;
 }
 
+.form-check-input {
+  width: 1.2rem;
+  height: 1.2rem;
+  cursor: pointer;
+}
 .form-check-input:checked {
   background-color: transparent;
   border-color: grey;
+}
+.form-check-input:focus {
+  box-shadow: none;
+}
+
+.profile-img {
+  width: 100%;
+}
+
+nav.profile {
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 100%);
 }/*# sourceMappingURL=style.css.map */
