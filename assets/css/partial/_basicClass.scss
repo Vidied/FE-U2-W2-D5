@@ -1,14 +1,17 @@
 @import "./colori";
 
+.smaller {
+    font-size: 0.6rem;
+}
+
+// PAGINA HOME
+
 nav {
-    a {
+    a 
+    {display: inline-block;
         width: 10%;
         img{width: 100%;}
     }
-}
-
-button.bg-transparent.text-light-grey {
-    border: 1px solid $text-light-grey;
 }
 
 .nav-link {
@@ -24,7 +27,14 @@ button.bg-transparent.text-light-grey {
     padding: 0.25rem;
 }
 
-.smaller {
-    font-size: 0.6rem;
-}
 
+
+// PAGINA PROFILE
+
+textarea {
+    background-color: grey;
+    height: 1.6rem;
+    color:  white;
+    overflow: hidden;
+    resize: none;
+}

@@ -2,32 +2,4 @@
 @import "./partial/basicClass";
 
 
-nav {
-    a {
-        width: 10%;
-        img{width: 100%;}
-    }
-};
 
-.nav-link {
-    &.small-forzato {
-        font-size: 0.75rem;
- width: 100%;   
-    }
-}
-
-.icone {
-    width: 30px;
-    height: 20px;
-    padding: 0.25rem;
-}
-
-button.bg-transparent.text-light-grey {
-    border: 1px solid $text-light-grey;
-    font-size: 0.8rem;
-    margin-top: 15px;
-    
-    &:hover {
-        background-color: rgba(255, 255, 255, 0.1) !important;
-    }
-}

@@ -1,23 +1,17 @@
 .text-light-grey {
-  color: lightgray;
+  color: lightgrey;
 }
 
-nav a {
-  width: 10%;
-}
-nav a img {
-  width: 100%;
+.bg-grey {
+  background-color: rgb(54, 54, 54);
 }
 
-.nav-link.small-forzato {
-  font-size: 0.75rem;
-  width: 100%;
+.text-light-grey {
+  color: lightgrey;
 }
 
-.icone {
-  width: 30px;
-  height: 20px;
-  padding: 0.25rem;
+.bg-grey {
+  background-color: rgb(54, 54, 54);
 }
 
 .smaller {
@@ -25,6 +19,7 @@ nav a img {
 }
 
 nav a {
+  display: inline-block;
   width: 10%;
 }
 nav a img {
@@ -40,4 +35,12 @@ nav a img {
   width: 30px;
   height: 20px;
   padding: 0.25rem;
+}
+
+textarea {
+  background-color: grey;
+  height: 1.6rem;
+  color: white;
+  overflow: hidden;
+  resize: none;
 }/*# sourceMappingURL=style.css.map */
