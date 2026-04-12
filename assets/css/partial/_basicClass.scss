@@ -28,15 +28,26 @@
 .h-30px {
     height: 30px;
 }
+
+.bg-netflix {
+    background-color: #141414;
+}
+
+.sfumatura{
+background: linear-gradient(to bottom, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 100%);
+    }
+
 // PAGINA HOME
 
-nav {
-    a 
+.navbar-brand
     {display: inline-block;
         width: 10%;
-        img{width: 100%;}
+        min-width: 100px;
+      max-width: 150px;
+        img{height: 100%;
+            width: 100%;}
     }
-}
+
 
 .nav-link {
     &.small-forzato {
@@ -77,12 +88,7 @@ textarea {
 
 .profile-img {
     width: 100%;
-}
-
-nav {
-    &.profile {
-background: linear-gradient(to bottom, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 100%);
-    }
+    max-width: 150px;
 }
 
 // PAGINA ACCOUNT 
