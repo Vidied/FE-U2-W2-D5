@@ -34,6 +34,14 @@
   border-color: white;
 }
 
+.l-spa-1px {
+  letter-spacing: 1px;
+}
+
+.h-30px {
+  height: 30px;
+}
+
 nav a {
   display: inline-block;
   width: 10%;
@@ -83,5 +91,20 @@ nav.profile {
 }
 
 .membership {
-  box-shadow: 3px 3px 10px -1px rgba(0, 0, 0, 0.74);
+  background-color: #e6e6e6;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  color: #000;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+.membership:hover {
+  background-color: #d9d9d9;
+}
+.membership:active {
+  background-color: #ccc;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.w-49 {
+  width: 49vw;
 }/*# sourceMappingURL=style.css.map */
