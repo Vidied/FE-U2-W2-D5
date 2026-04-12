@@ -80,4 +80,8 @@ textarea {
 
 nav.profile {
   background: linear-gradient(to bottom, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 100%);
+}
+
+.membership {
+  box-shadow: 3px 3px 10px -1px rgba(0, 0, 0, 0.74);
 }/*# sourceMappingURL=style.css.map */
